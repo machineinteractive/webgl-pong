@@ -4,7 +4,7 @@ WebGL Pong
 
 A WebGL/HTML5 Pong Remake.
 
-https://llopisdon.github.io/webgl-pong/
+https://machineinteractive.github.io/webgl-pong/
 
 ![screenshot](/res/screenshot.png)
 
